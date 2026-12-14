@@ -16,11 +16,12 @@ Warm, light color themes for VS Code and Notepad++.
 
 ### VS Code
 
-1. Download the `.vsix` file from [Releases](https://github.com/eneserdin/riverstone-themes/releases).
+1. Download [`riverstone-themes-1.2.0.vsix`](https://github.com/eneserdin/riverstone-themes/raw/main/dist/riverstone-themes-1.2.0.vsix).
 2. In VS Code, open the Extensions view, select **…** → **Install from VSIX**, and choose the file.
+   Alternatively, run `code --install-extension riverstone-themes-1.2.0.vsix`.
 3. Run **Preferences: Color Theme** and select **Riverstone Notepad** or **Riverstone Light**.
 
-To build from source: `npx @vscode/vsce package`
+To build from source (requires Node.js): `npx @vscode/vsce package`
 
 ### Notepad++
 
