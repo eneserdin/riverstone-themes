@@ -8,7 +8,7 @@ Warm, light color themes for VS Code and Notepad++, plus an Ubuntu-style look fo
 
 ## Themes
 
-**Riverstone Notepad** uses a cream background with classic syntax colors: bold blue keywords, bold navy operators, green comments, gray strings, and orange numbers. It is available for both VS Code and Notepad++; the Notepad++ version covers 95 languages, including Python, C/C++, Java, VHDL, Verilog, PowerShell, JSON, YAML, HTML, and SQL.
+**Riverstone Notepad** uses a cream background with classic syntax colors: bold blue keywords, bold navy operators, green comments, gray strings, and orange numbers. It is available for both VS Code and Notepad++; the Notepad++ version covers 93 languages, including Python, C/C++, Java, VHDL, Verilog, PowerShell, JSON, YAML, HTML, and SQL.
 
 **Riverstone Light** is a calm, low-contrast variant on warm paper tones, for VS Code.
 
