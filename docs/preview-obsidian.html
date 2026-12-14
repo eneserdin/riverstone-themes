@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Riverstone Notepad preview</title>
+<style>
+body{margin:0;padding:24px;background:#d8cbb8;font-family:system-ui,sans-serif}
+.win{max-width:920px;margin:auto;border:1px solid #3A3A3A;border-radius:8px;overflow:hidden;box-shadow:0 8px 30px #0002}
+.title{background:#1E1E1E;color:#DADADA;font-size:12px;text-align:center;padding:7px;border-bottom:1px solid #E0CBAE}
+.main{display:flex;height:620px}
+.act{width:44px;background:#1E1E1E;border-right:1px solid #3A3A3A;display:flex;flex-direction:column;align-items:center;gap:18px;padding-top:12px}
+.act i{width:20px;height:20px;border-radius:4px;background:#6E6E6E;display:block}.act i.on{background:#DADADA;box-shadow:-12px 0 0 -8px #7F6DF2}
+.side{width:200px;background:#262626;border-right:1px solid #3A3A3A;font-size:13px;color:#DADADA}
+.side h4{margin:0;padding:8px 12px;font-size:11px;color:#A0A0A0;letter-spacing:.05em}
+.side div{padding:3px 20px}.side .sel{background:#3A3550;color:#fff}.side .g{color:#6E6E6E}.side .m{color:#82AAFF}
+.ed{flex:1;display:flex;flex-direction:column;background:#FFF1E0;min-width:0}
+.tabs{display:flex;background:#1E1E1E;border-bottom:1px solid #3A3A3A;font-size:13px}
+.tab{padding:8px 14px;color:#A0A0A0;border-right:1px solid #3A3A3A;background:#262626}.tab.on{background:#FFF1E0;color:#000000;border-top:2px solid #7F6DF2;margin-bottom:-1px}
+pre{margin:0;padding:10px 0;font:14px/1.55 "JetBrains Mono",Consolas,Menlo,monospace;color:#000000;overflow:auto;flex:1}
+.l{display:block;padding-right:16px}.l.hl{background:#FBE6CB}
+.n{display:inline-block;width:42px;text-align:right;padding-right:16px;color:#9A8670}.hl .n{color:#5A4A3A}
+.c{color:#008000}.k{color:#0000FF;font-weight:700}.s{color:#6E6E6E}.num{color:#FF8000}.f{color:#95004A}.t{color:#8000FF}.cn{color:#000000}.self{color:#000000}.d{color:#804000}.p{color:#000000}.o{color:#000080;font-weight:700}.pr{color:#000000}.e{color:#6E6E6E}
+.sel{background:#C0D8F0}
+.cur{border-left:2px solid #000;margin-left:-1px}
+.term{height:110px;white-space:pre;background:#262626;border-top:1px solid #3A3A3A;font:13px/1.5 Consolas,Menlo,monospace;padding:6px 12px;color:#DADADA}
+.term .h{font:11px system-ui;color:#DADADA;border-bottom:2px solid #7F6DF2;display:inline-block;margin-bottom:6px;padding-bottom:2px;letter-spacing:.05em}
+.status{background:#1E1E1E;color:#A0A0A0;font-size:12px;padding:4px 12px;border-top:1px solid #3A3A3A;display:flex;justify-content:space-between}
+.sw{max-width:920px;margin:18px auto 0;display:flex;flex-wrap:wrap;gap:8px}
+.sw span{font-size:12px;color:#000000;background:#FFF1E0;border:1px solid #E0CBAE;border-radius:6px;padding:6px 10px;display:flex;align-items:center;gap:6px}
+.sw b{width:14px;height:14px;border-radius:3px;display:inline-block}
+</style></head><body>
+<div class="win">
+<div class="title">gradebook.py — CS1 — Visual Studio Code</div>
+<div class="main">
+<div class="act"><i class="on"></i><i></i><i></i><i></i></div>
+<div class="side"><h4>EXPLORER</h4><div>▾ CS1</div><div class="sel">gradebook.py</div><div class="g">lab03_loops.py</div><div class="m">references.py</div><div>README.md</div></div>
+<div class="ed">
+<div class="tabs"><div class="tab on">gradebook.py</div><div class="tab">references.py</div></div>
+<pre><span class="l"><span class="n">1</span><span class="c"># Simple gradebook for CS1 — structures with dataclasses</span></span><span class="l"><span class="n">2</span><span class="d">from</span> dataclasses <span class="d">import</span> <span class="t">dataclass</span>, field</span><span class="l"><span class="n">3</span></span><span class="l"><span class="n">4</span><span class="cn">PASSING</span> <span class="o">=</span> <span class="num">70.0</span></span><span class="l"><span class="n">5</span></span><span class="l"><span class="n">6</span><span class="d">@dataclass</span></span><span class="l"><span class="n">7</span><span class="k">class</span> <span class="t">Student</span><span class="o">:</span></span><span class="l"><span class="n">8</span>    <span class="pr">name</span><span class="o">:</span> <span class="t">str</span></span><span class="l"><span class="n">9</span>    <span class="pr">scores</span><span class="o">:</span> <span class="t">list</span>[<span class="t">float</span>] <span class="o">=</span> <span class="f">field</span>(<span class="p">default_factory</span><span class="o">=</span><span class="t">list</span>)</span><span class="l"><span class="n">10</span></span><span class="l"><span class="n">11</span>    <span class="k">def</span> <span class="f">average</span>(<span class="self">self</span>) <span class="o">-&gt;</span> <span class="t">float</span><span class="o">:</span></span><span class="l hl"><span class="n">12</span>        <span class="k">if</span> <span class="k">not</span> <span class="self">self</span>.<span class="pr">scores</span><span class="o">:</span><span class="cur"></span></span><span class="l"><span class="n">13</span>            <span class="k">return</span> <span class="num">0.0</span></span><span class="l"><span class="n">14</span>        <span class="k">return</span> <span class="t">sum</span>(<span class="self">self</span>.<span class="pr">scores</span>) <span class="o">/</span> <span class="t">len</span>(<span class="self">self</span>.<span class="pr">scores</span>)</span><span class="l"><span class="n">15</span></span><span class="l"><span class="n">16</span><span class="k">def</span> <span class="f">report</span>(<span class="p">students</span>)<span class="o">:</span></span><span class="l"><span class="n">17</span>    <span class="k">for</span> s <span class="k">in</span> students<span class="o">:</span></span><span class="l"><span class="n">18</span>        status <span class="o">=</span> <span class="s">"pass"</span> <span class="k">if</span> s.<span class="f">average</span>() <span class="o">&gt;=</span> <span class="cn">PASSING</span> <span class="k">else</span> <span class="s">"retry"</span></span><span class="l"><span class="n">19</span>        <span class="t">print</span>(<span class="s">f"</span><span class="e">{</span>s.<span class="pr">name</span><span class="e">:</span><span class="s">&lt;10</span><span class="e">}</span> <span class="e">{</span>s.<span class="f">average</span>()<span class="e">:</span><span class="s">5.1f</span><span class="e">}</span>  <span class="e">{</span>status<span class="e">}</span><span class="s">"</span>)</span><span class="l"><span class="n">20</span></span><span class="l"><span class="n">21</span><span class="f">report</span>([<span class="t">Student</span>(<span class="s">"<span class="sel">Ada</span>"</span>, [<span class="num">92</span>, <span class="num">88</span>]), <span class="t">Student</span>(<span class="s">"Alan"</span>, [<span class="num">64</span>, <span class="num">71</span>])])</span></pre>
+<div class="term"><span class="h">TERMINAL</span>
+$ python gradebook.py
+Ada         90.0  pass
+Alan        67.5  retry</div>
+</div></div>
+<div class="status"><span>main  ✓ 0  ⚠ 0</span><span>Ln 12, Col 26   Python 3.12   Riverstone Obsidian</span></div>
+</div>
+<div class="sw">
+<span><b style="background:#FFF1E0;border:1px solid #ccc"></b>bg #FFF1E0</span><span><b style="background:#000"></b>text #000000</span><span><b style="background:#0000FF"></b>keyword #0000FF bold</span><span><b style="background:#8000FF"></b>type #8000FF</span><span><b style="background:#95004A"></b>function #95004A</span><span><b style="background:#FF8000"></b>number #FF8000</span><span><b style="background:#6E6E6E"></b>string #6E6E6E</span><span><b style="background:#000080"></b>operator #000080 bold</span><span><b style="background:#008000"></b>comment #008000</span><span><b style="background:#804000"></b>preprocessor/import #804000</span>
+</div>
+</body></html>

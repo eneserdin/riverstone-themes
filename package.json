@@ -1,8 +1,8 @@
 {
   "name": "riverstone-themes",
   "displayName": "Riverstone Themes",
-  "description": "Warm light themes for VS Code: Riverstone Notepad and Riverstone Light.",
-  "version": "1.2.0",
+  "description": "Warm themes for VS Code: Riverstone Notepad, Riverstone Obsidian, and Riverstone Light.",
+  "version": "1.3.0",
   "publisher": "riverstoneapps",
   "license": "MIT",
   "engines": {
@@ -29,6 +29,11 @@
         "label": "Riverstone Light",
         "uiTheme": "vs",
         "path": "./themes/riverstone-light-color-theme.json"
+      },
+      {
+        "label": "Riverstone Obsidian",
+        "uiTheme": "vs-dark",
+        "path": "./themes/riverstone-obsidian-color-theme.json"
       }
     ]
   },
