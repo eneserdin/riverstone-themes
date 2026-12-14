@@ -1,0 +1,35 @@
+{
+  "name": "riverstone-light",
+  "displayName": "Riverstone Light",
+  "description": "Riverstone light themes: a port of Ed's Notepad++ colors, plus a calm low-contrast variant.",
+  "version": "1.1.1",
+  "publisher": "riverstoneapps",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "light",
+    "theme",
+    "calm",
+    "low contrast",
+    "warm"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Riverstone Notepad",
+        "uiTheme": "vs",
+        "path": "./themes/riverstone-notepad-color-theme.json"
+      },
+      {
+        "label": "Riverstone Light",
+        "uiTheme": "vs",
+        "path": "./themes/riverstone-light-color-theme.json"
+      }
+    ]
+  }
+}
