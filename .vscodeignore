@@ -1,5 +1,6 @@
 docs/**
 notepad-plus-plus/**
+terminal/**
 dist/**
 *.vsix
 .gitignore

@@ -1,6 +1,6 @@
 # Riverstone Themes
 
-Warm, light color themes for VS Code and Notepad++.
+Warm, light color themes for VS Code and Notepad++, plus an Ubuntu-style look for Windows Terminal.
 
 | Riverstone Notepad | Riverstone Light |
 |---|---|
@@ -28,6 +28,10 @@ To build from source (requires Node.js): `npx @vscode/vsce package`
 1. Copy `notepad-plus-plus/Riverstone Notepad.xml` to `%AppData%\Notepad++\themes\`.
 2. Restart Notepad++.
 3. Go to **Settings** → **Style Configurator** and select **Riverstone Notepad**.
+
+## Windows Terminal
+
+The [`terminal`](terminal/) folder contains an Ubuntu color scheme for Windows Terminal and Ubuntu-style prompts for Command Prompt and PowerShell. See [terminal/README.md](terminal/README.md) for setup steps.
 
 ## License
 
