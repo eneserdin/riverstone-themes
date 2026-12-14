@@ -1,8 +1,8 @@
 {
-  "name": "riverstone-light",
-  "displayName": "Riverstone Light",
-  "description": "Riverstone light themes: a port of Ed's Notepad++ colors, plus a calm low-contrast variant.",
-  "version": "1.1.1",
+  "name": "riverstone-themes",
+  "displayName": "Riverstone Themes",
+  "description": "Warm light themes for VS Code: Riverstone Notepad and Riverstone Light.",
+  "version": "1.2.0",
   "publisher": "riverstoneapps",
   "license": "MIT",
   "engines": {
@@ -31,5 +31,10 @@
         "path": "./themes/riverstone-light-color-theme.json"
       }
     ]
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eneserdin/riverstone-themes"
+  },
+  "homepage": "https://github.com/eneserdin/riverstone-themes"
 }

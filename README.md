@@ -1,28 +1,33 @@
-# Riverstone themes
+# Riverstone Themes
 
-**Riverstone Notepad**: a port of Ed's Notepad++ style (cream `#FFF1E0`, blue bold keywords, green comments, gray strings (`#6E6E6E`), orange numbers, navy bold operators).
+Warm, light color themes for VS Code and Notepad++.
 
-**Riverstone Light**:
-
-A calm, low-contrast light theme for VS Code: warm paper background, muted syntax colors, and no glare.
-
-## Palette
-| Role | Color |
+| Riverstone Notepad | Riverstone Light |
 |---|---|
-| Background | `#F7F5F0` |
-| Text | `#45494F` |
-| Keywords | `#6F5E9E` (muted violet) |
-| Strings | `#48744C` (sage) |
-| Numbers / decorators | `#9A6230` (amber) |
-| Functions | `#33698F` (slate blue) |
-| Types / builtins | `#287672` (teal) |
-| Constants / self | `#97554D` (clay) |
-| Comments | `#80827A` (italic) |
+| ![Riverstone Notepad](docs/riverstone-notepad.png) | ![Riverstone Light](docs/riverstone-light.png) |
 
-Syntax colors meet at least 4.4:1 contrast on the background; comments sit lower on purpose.
+## Themes
 
-## Install
-`code --install-extension riverstone-light-1.1.0.vsix`, or in VS Code: Extensions → `...` → Install from VSIX. Then pick **Riverstone Light** from *Preferences: Color Theme*.
+**Riverstone Notepad** uses a cream background with classic syntax colors: bold blue keywords, bold navy operators, green comments, gray strings, and orange numbers. It is available for both VS Code and Notepad++.
 
-## Tweak
-Edit `themes/riverstone-light-color-theme.json`, then press F5 in this folder to try changes in an Extension Development Host.
+**Riverstone Light** is a calm, low-contrast variant on warm paper tones, for VS Code.
+
+## Installation
+
+### VS Code
+
+1. Download the `.vsix` file from [Releases](https://github.com/eneserdin/riverstone-themes/releases).
+2. In VS Code, open the Extensions view, select **…** → **Install from VSIX**, and choose the file.
+3. Run **Preferences: Color Theme** and select **Riverstone Notepad** or **Riverstone Light**.
+
+To build from source: `npx @vscode/vsce package`
+
+### Notepad++
+
+1. Copy `notepad-plus-plus/Riverstone Notepad.xml` to `%AppData%\Notepad++\themes\`.
+2. Restart Notepad++.
+3. Go to **Settings** → **Style Configurator** and select **Riverstone Notepad**.
+
+## License
+
+[MIT](LICENSE)

@@ -1,2 +1,4 @@
-preview*.html
+docs/**
+notepad-plus-plus/**
 *.vsix
+.gitignore
